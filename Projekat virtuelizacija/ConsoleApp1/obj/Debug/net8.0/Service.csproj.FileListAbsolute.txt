@@ -1,0 +1,4 @@
+C:\Users\Vladimir Gajic\Desktop\Projekat virtuelizacija\ConsoleApp1\obj\Debug\net8.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vladimir Gajic\Desktop\Projekat virtuelizacija\ConsoleApp1\obj\Debug\net8.0\Service.AssemblyInfoInputs.cache
+C:\Users\Vladimir Gajic\Desktop\Projekat virtuelizacija\ConsoleApp1\obj\Debug\net8.0\Service.AssemblyInfo.cs
+C:\Users\Vladimir Gajic\Desktop\Projekat virtuelizacija\ConsoleApp1\obj\Debug\net8.0\Service.csproj.CoreCompileInputs.cache
